@@ -321,3 +321,11 @@ Never commit a real `.env` file. Only `.env.example` files belong in Git.
 - [Architecture](docs/architecture.md)
 - [API contract](docs/api.md)
 - [Milestones](docs/milestones.md)
+
+## Repository activity
+
+This section records minor repository activity used to keep the branch active
+(e.g. status updates, dependency refreshes, documentation tweaks). Each entry is
+a small, non-breaking change made on its own commit.
+
+- Initial activity commit: added this activity log section.
